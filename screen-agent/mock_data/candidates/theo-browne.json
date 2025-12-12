@@ -1,0 +1,52 @@
+{
+  "name": "Theo Browne",
+  "headline": "YouTuber & CEO @ T3 Chat (YC W22)",
+  "location": "San Francisco, California, United States",
+  "summary": "I build things. Well known for my videos, my tech stack, my advice, and my business. CEO @ Ping.gg (YC W22). Investor in over 50 startups too :)",
+  "experience": [
+    {
+      "company": "YouTube",
+      "role": "Developer YouTuber",
+      "timeline": "April 2022 - Present (3 years 9 months)",
+      "location": "United States",
+      "details": "3 million views a month from senior developers. Making enough money that I will laugh at you if you reach out about shitty job opportunities."
+    },
+    {
+      "company": "Ping Labs",
+      "role": "Founder & CEO",
+      "timeline": "September 2021 - Present (4 years 4 months)",
+      "location": "San Francisco, California, United States",
+      "details": "YC backed startup building tools for devs and creators"
+    },
+    {
+      "company": "Turntable (tt.fm) — TTFM Labs",
+      "role": "Lead Developer, Founding Member",
+      "timeline": "February 2021 - September 2021 (8 months)",
+      "details": "Hired to build the Android app, ended up rebuilding everything lol"
+    },
+    {
+      "company": "Twitch",
+      "role": "Software Engineer",
+      "timeline": "February 2017 - February 2021 (4 years 1 month)",
+      "location": "San Francisco Bay Area",
+      "details": "Critical in Twitch's move from Ember and Rails to React, Typescript, and GraphQL. Worked on desktop applications using Electron. Member of 9 distinct teams."
+    },
+    {
+      "company": "Rensselaer Polytechnic Institute",
+      "role": "Mentor",
+      "timeline": "January 2014 - January 2017 (3 years 1 month)",
+      "details": "Mentor for the Rennselaer Center for Open Source, helping new contributors get started."
+    },
+    {
+      "company": "Amazon",
+      "role": "Software Engineer",
+      "timeline": "May 2015 - August 2015 (4 months)"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Rensselaer Polytechnic Institute",
+      "degree": "Bachelor of Science (B.S.), Computer Science"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Tanner Linsley",
+  "headline": "Owner @TanStack & Co-Founder @Nozzle",
+  "location": "Syracuse, Utah, United States",
+  "summary": "⚔⚔ Creator of @Tan_Stack ⚔ TypeScript Web ⚔⚔ Open Source Software UI/UX/DX Co-Founder @NozzleIO ‍@ChurchOfJesusChrist. Obsessive and passionate about TypeScript/JavaScript, UI & UX, software engineering, data visualization and much more. I make it a huge priority to stay on the edge of the modern software stack while both using and developing new solutions. I have written and help maintain many widely used open source projects.",
+  "top_skills": ["JavaScript", "React.js", "Data Visualization"],
+  "languages": ["Portuguese"],
+  "experience": [
+    {
+      "company": "TanStack",
+      "role": "Owner and Operator",
+      "timeline": "January 2024 - Present (2 years)",
+      "location": "Salt Lake City, Utah, United States"
+    },
+    {
+      "company": "Nozzle - Enterprise Keyword Rank Tracking Tool",
+      "role": "Co-Founder & VP of UI / UX",
+      "timeline": "April 2014 - Present (11 years 9 months)"
+    },
+    {
+      "company": "Northridge Publishing",
+      "total_duration": "1 year 7 months",
+      "roles": [
+        {
+          "title": "Director of Technology",
+          "timeline": "May 2013 - February 2014 (10 months)",
+          "details": "Reconstructed technology and digital production process to be 100% digital. Maintained enterprise servers and databases. Achieved massive cuts on operating costs by consolidating server processes."
+        },
+        {
+          "title": "Senior Web Developer",
+          "timeline": "November 2012 - May 2013 (7 months)",
+          "details": "Expanded and maintained internal technology for sales and operations. Administrated company's main website and sub-client websites."
+        },
+        {
+          "title": "Junior Web Developer",
+          "timeline": "August 2012 - November 2012 (4 months)",
+          "details": "Designed and maintained Premium Wordpress E-Commerce Installations."
+        }
+      ]
+    },
+    {
+      "company": "Simply Mac",
+      "role": "Software Technician",
+      "timeline": "July 2011 - August 2012 (1 year 2 months)",
+      "details": "Professional for software questions and solutions. Diagnosed and repaired software and helped hardware technicians."
+    },
+    {
+      "company": "Ogden Valley Magazine and DataZ.com",
+      "total_duration": "1 year 9 months",
+      "roles": [
+        {
+          "title": "Web Designer, Photographer, Video Editor",
+          "timeline": "May 2008 - June 2009 (1 year 2 months)",
+          "details": "Website construction and maintenance. Filming, editing, and audio recording for events and commercials."
+        },
+        {
+          "title": "Intern",
+          "timeline": "October 2007 - May 2008 (8 months)",
+          "details": "Website construction for online communities and events. Creative video editing."
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Utah Valley University",
+      "degree": "Digital Media, Internet Techology · (2011 - 2014)"
+    },
+    {
+      "institution": "Weber High School",
+      "degree": "High School Diploma, General · (2005 - 2008)"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Lee Robinson",
+  "headline": "Teaching coding with AI at Cursor",
+  "location": "Des Moines, Iowa, United States",
+  "top_skills": ["Programming", "Leadership", "Computer Science"],
+  "experience": [
+    {
+      "company": "Cursor",
+      "role": "VP, Developer Education",
+      "timeline": "July 2025 - Present (6 months)"
+    },
+    {
+      "company": "Vercel",
+      "total_duration": "5 years",
+      "roles": [
+        {
+          "title": "VP of Developer Experience",
+          "timeline": "June 2022 - July 2025 (3 years 2 months)",
+          "details": "Led community, education, and docs. Served as interim Product leader."
+        },
+        {
+          "title": "Director of Developer Relations",
+          "timeline": "April 2021 - June 2022 (1 year 3 months)"
+        },
+        {
+          "title": "Developer Relations",
+          "timeline": "August 2020 - April 2021 (9 months)"
+        }
+      ]
+    },
+    {
+      "company": "Hy-Vee, Inc.",
+      "total_duration": "2 years",
+      "roles": [
+        {
+          "title": "Senior Software Engineer",
+          "timeline": "December 2019 - September 2020 (10 months)",
+          "details": "Rebuilt legacy .NET application with React and React Native. Led migration to Next.js."
+        },
+        {
+          "title": "Software Engineer II",
+          "timeline": "October 2018 - December 2019 (1 year 3 months)"
+        }
+      ]
+    },
+    {
+      "company": "Workiva",
+      "total_duration": "3 years 2 months",
+      "roles": [
+        {
+          "title": "Software Engineer",
+          "timeline": "May 2016 - September 2018 (2 years 5 months)",
+          "details": "Gained production experience using React. Built regression prediction tooling."
+        },
+        {
+          "title": "Software Engineering Intern",
+          "timeline": "August 2015 - May 2016 (10 months)"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Iowa State University",
+      "degree": "Bachelor of Science (B.S.), Computer Engineering"
+    }
+  ]
+}

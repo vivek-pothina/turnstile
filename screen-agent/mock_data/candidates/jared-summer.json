@@ -1,0 +1,55 @@
+{
+  "name": "Jarred Sumner",
+  "headline": "Oven is hiring systems engineers with C/C++ or Zig experience",
+  "location": "San Francisco, California, United States",
+  "top_skills": ["JavaScript", "Mobile Applications", "Ruby on Rails"],
+  "experience": [
+    {
+      "company": "Oven",
+      "role": "Founder & CEO",
+      "timeline": "March 2021 - Present (4 years 10 months)",
+      "location": "San Francisco, California, United States"
+    },
+    {
+      "company": "Stripe",
+      "role": "Front End Engineer",
+      "timeline": "August 2018 - March 2019 (8 months)"
+    },
+    {
+      "company": "Side Projects",
+      "role": "Owner",
+      "timeline": "February 2018 - August 2018 (7 months)"
+    },
+    {
+      "company": "Stripe",
+      "role": "Front End Engineer",
+      "timeline": "June 2017 - February 2018 (9 months)"
+    },
+    {
+      "company": "Freelance & Side Projects",
+      "role": "Owner",
+      "timeline": "February 2016 - June 2017 (1 year 5 months)",
+      "details": "Consumer web and mobile apps used by 5+ million people across 15+ countries. Products include Pokecrew (Pokemon GO map), AccessURL (password sharing extension), and FriendSwipe (Tinder interface)."
+    },
+    {
+      "company": "Intercom",
+      "role": "Product Engineer",
+      "timeline": "September 2015 - February 2016 (6 months)",
+      "location": "San Francisco Bay Area"
+    },
+    {
+      "company": "Teespring",
+      "role": "Full Stack Engineer, Intern",
+      "timeline": "June 2014 - September 2014 (4 months)",
+      "location": "san francisco, california"
+    },
+    {
+      "company": "Lockitron",
+      "role": "Software Developer",
+      "timeline": "May 2012 - February 2014 (1 year 10 months)",
+      "location": "mountain view, california",
+      "details": "Joined as first employee at age 16. Implemented e-commerce system, iOS onboarding, and core business logic."
+    }
+  ],
+  "honors_awards": ["Thiel Fellowship"]
+}

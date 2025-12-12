@@ -1,0 +1,64 @@
+{
+  "name": "Andrej Karpathy",
+  "headline": "(Former) Director of AI at Tesla, OpenAI, PhD @ Stanford. I don't use or check my LinkedIn, I only have an account for searching/hiring. Please use my X/email to contact.",
+  "location": "San Francisco, California, United States",
+  "summary": "https://karpathy.ai/",
+  "top_skills": ["Web Design", "Machine Learning", "Computer Graphics"],
+  "experience": [
+    {
+      "company": "Tesla",
+      "role": "Sr Director of AI",
+      "timeline": "June 2017 - July 2022 (5 years 2 months)",
+      "location": "Palo Alto",
+      "details": "Led the computer vision team of Tesla Autopilot, focusing on data gathering, neural network training, and deployment on custom chips. Worked towards Full Self-Driving for a fleet of millions of cars."
+    },
+    {
+      "company": "OpenAI",
+      "role": "Research Scientist",
+      "timeline": "January 2016 - June 2017 (1 year 6 months)",
+      "location": "San Francisco Bay Area",
+      "details": "Founding member; helped with recruiting and structuring. Worked on deep learning for generative models (PixelCNN++) and deep reinforcement learning."
+    },
+    {
+      "company": "Stanford University",
+      "role": "PhD student",
+      "timeline": "September 2011 - September 2016 (5 years 1 month)",
+      "details": "Thesis focused on convolutional/recurrent neural networks in computer vision and NLP (e.g., image captioning). Primary instructor for CS 231n: Convolutional Neural Networks for Visual Recognition, growing class size from 150 to 750 students."
+    },
+    {
+      "company": "Google DeepMind",
+      "role": "Research Intern",
+      "timeline": "June 2015 - September 2015 (4 months)",
+      "location": "London, UK",
+      "details": "Model-based Deep Reinforcement Learning research"
+    },
+    {
+      "company": "Google",
+      "role": "Google Research Summer Intern",
+      "timeline": "June 2013 - September 2013 (4 months)",
+      "location": "Mountain View, CA",
+      "details": "Supervised Deep Learning / Computer Vision for YouTube videos"
+    },
+    {
+      "company": "Google",
+      "role": "Google Research Summer Intern",
+      "timeline": "May 2011 - September 2011 (5 months)",
+      "location": "Mountain View, CA",
+      "details": "Unsupervised Deep Learning / Computer Vision for YouTube videos"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "degree": "PhD, Computer Science · (2011 - 2016)"
+    },
+    {
+      "institution": "The University of British Columbia",
+      "degree": "MSc, Computer Science · (2009 - 2011)"
+    },
+    {
+      "institution": "University of Toronto",
+      "degree": "BSc, Computer Science, Physics · (2005 - 2009)"
+    }
+  ]
+}

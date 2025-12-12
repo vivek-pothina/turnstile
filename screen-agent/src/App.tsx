@@ -1,81 +1,47 @@
-import { useConversation } from '@elevenlabs/react';
-import { useCallback, useState } from 'react';
-import './App.css'; // Import the styles above
+import { NavLink, Route, Routes } from 'react-router-dom';
+import CandidatesPage from './pages/CandidatesPage';
+import PlaygroundPage from './pages/PlaygroundPage';
+
+function TabLink({ to, label }: { to: string; label: string }) {
+  return (
+    <NavLink
+      to={to}
+      className={({ isActive }) =>
+        [
+          'rounded-full px-3 py-1.5 text-sm font-medium transition',
+          isActive
+            ? 'bg-white/10 text-white'
+            : 'text-neutral-300 hover:bg-white/5 hover:text-white',
+        ].join(' ')
+      }
+    >
+      {label}
+    </NavLink>
+  );
+}
 
 export default function App() {
-  const [errorMsg, setErrorMsg] = useState('');
-
-  const conversation = useConversation({
-    onConnect: () => console.log('Connected to ElevenLabs'),
-    onDisconnect: () => console.log('Disconnected'),
-    onMessage: (message) => console.log('Message:', message),
-    onError: (error) => {
-      console.error('Error:', error);
-      setErrorMsg(typeof error === 'string' ? error : 'An error occurred');
-    },
-  });
-
-  const startInterview = useCallback(async () => {
-    try {
-      setErrorMsg('');
-      // 1. Explicitly ask for Mic Permission first
-      await navigator.mediaDevices.getUserMedia({ audio: true });
-
-      // 2. Start the session
-      await conversation.startSession({
-        agentId: 'agent_4001kc7gs179e99ax36nx5pv7351',
-        connectionType: 'websocket'
-      });
-
-    } catch (err) {
-      console.error(err);
-      setErrorMsg('Microphone access denied or invalid Agent ID');
-    }
-  }, [conversation]);
-
-  const stopInterview = useCallback(async () => {
-    await conversation.endSession();
-  }, [conversation]);
-
-  // Helper to determine Orb Class
-  const getOrbClass = () => {
-    if (conversation.status !== 'connected') return 'orb';
-    if (conversation.isSpeaking) return 'orb speaking';
-    return 'orb listening';
-  };
-
   return (
-    <div className="container">
-      <div className="eyebrow">// CANDIDATE_SCREENING</div>
-      <h1>Turnstile</h1>
+    <div className="min-h-screen w-screen">
+      <header className="fixed inset-x-0 top-0 z-10 border-b border-white/10 bg-black/40 backdrop-blur">
+        <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-3">
+          <div className="text-xs font-semibold tracking-widest text-neutral-400">
+            TURNSTILE
+          </div>
+          <nav className="flex items-center gap-2">
+            <TabLink to="/" label="Playground" />
+            <TabLink to="/candidates" label="Candidates" />
+          </nav>
+        </div>
+      </header>
 
-      {/* The Visualizer Orb */}
-      <div className={getOrbClass()}></div>
-
-      {/* Controls */}
-      <div className="controls">
-        <button
-          className="btn-start"
-          onClick={startInterview}
-          disabled={conversation.status === 'connected'}
-        >
-          {conversation.status === 'connected' ? 'Interview Active' : 'Begin Interview'}
-        </button>
-
-        <button
-          className="btn-stop"
-          onClick={stopInterview}
-          disabled={conversation.status !== 'connected'}
-        >
-          End Session
-        </button>
-      </div>
-
-      {/* Debug/Status Info */}
-      <div className="status">
-        <p>Status: <strong>{conversation.status}</strong></p>
-        {errorMsg && <p style={{ color: 'red' }}>Error: {errorMsg}</p>}
-      </div>
+      <main className="pt-16">
+        <Routes>
+          <Route path="/" element={<PlaygroundPage />} />
+          <Route path="/playground" element={<PlaygroundPage />} />
+          <Route path="/candidates" element={<CandidatesPage />} />
+        </Routes>
+      </main>
     </div>
   );
 }
