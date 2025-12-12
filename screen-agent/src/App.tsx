@@ -46,19 +46,20 @@ export default function App() {
 
   return (
     <div className="container">
-      <h1>ScreenAgent.ai</h1>
+      <div className="eyebrow">// CANDIDATE_SCREENING</div>
+      <h1>Turnstile</h1>
 
       {/* The Visualizer Orb */}
       <div className={getOrbClass()}></div>
 
       {/* Controls */}
-      <div style={{ display: 'flex', gap: '10px' }}>
+      <div className="controls">
         <button
           className="btn-start"
           onClick={startInterview}
           disabled={conversation.status === 'connected'}
         >
-          {conversation.status === 'connected' ? 'Interview Active' : 'Start Interview'}
+          {conversation.status === 'connected' ? 'Interview Active' : 'Begin Interview'}
         </button>
 
         <button
@@ -66,7 +67,7 @@ export default function App() {
           onClick={stopInterview}
           disabled={conversation.status !== 'connected'}
         >
-          End
+          End Session
         </button>
       </div>
 

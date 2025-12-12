@@ -1,92 +1,208 @@
-/* App.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+/* Clean Reset */
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  background-color: #0a0a0a;
-  /* Dark background */
-  color: white;
-  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #050505;
+  background-image:
+    radial-gradient(circle at 50% 0%, #1a1a1a 0%, transparent 75%),
+    radial-gradient(circle at 50% 100%, #111 0%, transparent 75%);
+  color: #e5e5e5;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
 }
 
 .container {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 2rem;
+  gap: 3rem;
   text-align: center;
+  width: 100%;
+  max-width: 600px;
+  padding: 2rem;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.eyebrow {
+  font-family: 'Courier New', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.25em;
+  color: #525252;
+  margin-bottom: -0.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+h1 {
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  margin: 0;
+  font-size: 2.5rem;
+  background: linear-gradient(to bottom right, #fff, #888);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.controls {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
 }
 
 /* The Glowing Orb */
 .orb {
-  width: 150px;
-  height: 150px;
+  width: 180px;
+  height: 180px;
   border-radius: 50%;
-  background: #333;
-  transition: all 0.3s ease;
-  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  background: #1a1a1a;
+  box-shadow:
+    0 0 30px rgba(255, 255, 255, 0.05),
+    inset 0 0 20px rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+/* Add a subtle inner light for idle state */
+.orb::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.1), transparent 60%);
+  opacity: 0.5;
 }
 
 .orb.listening {
-  background: #3b82f6;
-  /* Blue */
-  box-shadow: 0 0 40px #3b82f6;
+  background: #2563eb;
+  /* A richer blue */
+  box-shadow:
+    0 0 60px rgba(37, 99, 235, 0.4),
+    0 0 100px rgba(37, 99, 235, 0.2),
+    inset 0 0 30px rgba(255, 255, 255, 0.2);
   transform: scale(1.05);
+  animation: breathe 3s infinite ease-in-out;
+  border-color: rgba(37, 99, 235, 0.5);
 }
 
 .orb.speaking {
-  background: #22c55e;
-  /* Green */
-  box-shadow: 0 0 60px #22c55e;
-  animation: pulse 1.5s infinite;
+  background: #10b981;
+  /* A vivid emerald */
+  box-shadow:
+    0 0 60px rgba(16, 185, 129, 0.4),
+    0 0 100px rgba(16, 185, 129, 0.2),
+    inset 0 0 30px rgba(255, 255, 255, 0.2);
+  animation: pulse-speak 1.5s infinite ease-in-out;
+  border-color: rgba(16, 185, 129, 0.5);
 }
 
-@keyframes pulse {
-  0% {
-    transform: scale(1);
+@keyframes breathe {
+
+  0%,
+  100% {
+    transform: scale(1.05);
     opacity: 1;
   }
 
   50% {
     transform: scale(1.1);
-    opacity: 0.8;
+    opacity: 0.85;
+  }
+}
+
+@keyframes pulse-speak {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 60px rgba(16, 185, 129, 0.4);
+  }
+
+  50% {
+    transform: scale(1.15);
+    box-shadow: 0 0 80px rgba(16, 185, 129, 0.6);
   }
 
   100% {
     transform: scale(1);
-    opacity: 1;
+    box-shadow: 0 0 60px rgba(16, 185, 129, 0.4);
   }
 }
 
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Status & Debug */
 .status {
-  color: #888;
-  font-size: 0.9rem;
+  color: #666;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-weight: 500;
   margin-top: 1rem;
+  opacity: 0.7;
 }
 
+/* Controls */
 button {
-  padding: 12px 24px;
-  font-size: 1rem;
-  font-weight: bold;
+  padding: 14px 32px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
   cursor: pointer;
-  border: none;
-  border-radius: 8px;
-  transition: opacity 0.2s;
-}
-
-button:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 99px;
+  /* Pill shape */
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(10px);
 }
 
 .btn-start {
-  background-color: white;
-  color: black;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.btn-start:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.5);
 }
 
 .btn-stop {
-  background-color: #dc2626;
-  color: white;
+  background: rgba(220, 38, 38, 0.1);
+  /* Subtle red tint */
+  color: #fca5a5;
+  border-color: rgba(220, 38, 38, 0.2);
+}
+
+.btn-stop:hover:not(:disabled) {
+  background: rgba(220, 38, 38, 0.2);
+  color: #fca5a5;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px -5px rgba(220, 38, 38, 0.2);
+}
+
+button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
 }
